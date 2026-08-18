@@ -2,35 +2,48 @@
 
 **Engenharia Elétrica (EESC-USP)** | **Data & BI Analyst** | **Ex-Líder de Powertrain (Fórmula SAE EV)**
 
-📍 São Carlos - SP  
-🌐 **[Acesse meu Portfólio Web](https://joaovitormiranda-eng.github.io/jv-engineering-website/)**  
-💼 **[LinkedIn](https://www.linkedin.com/in/joaovitormirandasousa/)** | 📧 **[E-mail](mailto:joaovitormonica87@gmail.com)** | 🏃 **[Strava](https://bit.ly/TreinosnoStrava)**
+📍 São Carlos, SP - Brasil  
+🌐 **[Portfólio Web](https://joaovitormiranda-eng.github.io/jv-engineering-website/)** | 💼 **[LinkedIn](https://www.linkedin.com/in/joaovitormirandasousa/)** | 🏃 **[Strava](https://www.strava.com/athletes/62682143)** | 📧 **[E-mail](mailto:joaovitormonica87@gmail.com)**
 
 ---
 
 ### 🧮 Sobre Mim
 
-- 🎓 **Formação:** Bacharelado em Engenharia Elétrica (Ênfase em Eletrônica) na **Universidade de São Paulo (EESC-USP)** *(Previsão: 2027)*.
-- 📊 **Data & BI (EloGroup):** Construção de pipelines ETL, consumo de APIs (Zendesk), modelagem de dados relacionais e criação de dashboards em Power BI com DAX.
-- ⚡ **Sistemas Embarcados & Alta Voltagem (EESC-USP Tupã):** Ex-Gerente de Powertrain para veículo elétrico de competição:
-  - 🏆 **1º Lugar** em Eficiência Energética e **2º Lugar** em Enduro (Fórmula SAE Brasil 2025).
-  - Dimensionamento do sistema de tração, cabeamento HV, monitoramento térmico e regeneração.
-- 🏃 **Atleta Universitário (CAASO):** Integrante da equipe de atletismo (1500m).
+- 🎓 **Formação:** Bacharelado em Engenharia Elétrica (Ênfase em Eletrônica) — **EESC-USP** *(Previsão: 2027)*.
+- 📜 **Liderança & Desenvolvimento:** Formado pelo **Aspire Leaders Program (Aspire Institute 2025)** com *Letter of Acknowledgement*.
+- 📊 **Business Intelligence & Dados (EloGroup):** Extração via APIs (Zendesk), automação de pipelines ETL, modelagem de dados relacionais e criação de dashboards com medidas avançadas em DAX no Power BI.
+- ⚡ **Engenharia & Alta Voltagem (Fórmula SAE EV):** Ex-Gerente do Subsistema Powertrain na equipe EESC-USP Tupã. Projetos de cabeamento HV, sistemas de tração, inversores, motores e monitoramento térmico.
+  - 🏆 **1º Lugar** em Eficiência Energética & **2º Lugar** em Enduro (Fórmula SAE Brasil 2025).
+- 🏃 **Atleta Universitário:** Corredor de pista (1500m) pela AAACASO — foco em consistência, alta performance e disciplina.
 
 ---
 
-### 🛠️ Tech Stack & Habilidades
+### 🛠️ Tech Stack & Competências
 
-| Categoria | Tecnologias & Ferramentas |
+| Área | Tecnologias & Ferramentas |
 | :--- | :--- |
-| **Dados & BI** | SQL, Power BI, DAX, Power Query, ETL, Modelagem de Dados |
-| **Programação & Scripting** | Python (Pandas, Automação), C/C++, GNU Bash, MATLAB, JSON, Git |
-| **Automação & Infra** | APIs REST, Linux (WSL/Ubuntu), VS Code, GitHub Actions |
-| **Sistemas Embarcados** | Projetos de Alta Voltagem (HV), Monitoramento Térmico, Eletrônica de Potência |
+| **Business Intelligence & Dados** | Power BI, Power Query, DAX, SQL, ETL, Modelagem Relacional, APIs REST (Zendesk) |
+| **Linguagens & Scripting** | Python (Pandas, Automação), C/C++, GNU Bash, MATLAB, JSON, Git/GitHub |
+| **Engenharia & Projetos** | AutoCAD, Diagramas Elétricos, NBR 5410 (Baixa Tensão), Instrumentação e Diagnóstico |
+| **Sistemas Embarcados & HV** | Cabeamento de Alta Voltagem (HV), Monitoramento Térmico, Motores Elétricos e Inversores |
+
+---
+
+### 📌 Trajetória Profissional
+
+* **EloGroup** — *Estagiário de Negócios / Summer Job (2026)*
+  * Construção e automação de dashboards executivos em Power BI integrados via API.
+  * Tratamento, limpeza, transformação e modelagem relacional de bases analíticas.
+* **EESC-USP Tupã (Fórmula SAE EV)** — *Gerente de Powertrain (2024–2025)*
+  * Gestão técnica e manufatura do sistema de tração elétrica de alta voltagem e segurança do veículo.
+* **MeuGuru** — *Tutor de Engenharia Elétrica & STEM (2025–2026)*
+  * Suporte acadêmico em circuitos elétricos, cálculo, física e resolução estruturada de problemas.
+* **Fermarcs Ferramentas** — *Técnico e Assistente de Manutenção (2020–2023)*
+  * Diagnóstico e reparo de ferramentas elétricas, máquinas e equipamentos de solda.
 
 ---
 
 ### 📂 Repositórios em Destaque
 
-- 🌐 [jv-engineering-website](https://github.com/joaovitormiranda-eng/jv-engineering-website): Código-fonte do meu portfólio pessoal em Hugo.
-- ⚙️ **SEL0337-Pratica1:** Exercícios e automação em terminal Bash para a disciplina de Sistemas Embarcados da USP.
+- 🌐 **[jv-engineering-website](https://github.com/joaovitormiranda-eng/jv-engineering-website):** Código-fonte do portfólio pessoal em Hugo hospedado no GitHub Pages.
+- ⚙️ **[SEL0337-Pratica1](https://github.com/joaovitormiranda-eng/SEL0337-Pratica1):** Scripts de automação em Bash, manipulação de arquivos Linux e gerenciamento de permissões.
