@@ -3,7 +3,7 @@
 **Engenharia Elétrica (EESC-USP)** | **Data & BI Analyst** | **Ex-Líder de Powertrain (Fórmula SAE EV)**
 
 📍 São Carlos, SP - Brasil  
-🌐 **[Portfólio Web](https://joaovitormiranda-eng.github.io/jv-engineering-website/)** | 💼 **[LinkedIn](https://www.linkedin.com/in/joaovitormirandasousa/)** | 🏃 **[Strava](https://www.strava.com/athletes/62682143)** | 📧 **[E-mail](mailto:joaovitormonica87@gmail.com)**
+🌐 **[Portfólio Web](https://joaovitormiranda-eng.github.io/jv-engineering-website/)** | 💼 **[LinkedIn](https://www.linkedin.com/in/joaovitormirandasousa/)** | 📧 **[E-mail](mailto:joaovitormonica87@gmail.com)**
 
 ---
 
