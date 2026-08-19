@@ -46,4 +46,4 @@
 ### 📂 Repositórios em Destaque
 
 - 🌐 **[jv-engineering-website](https://github.com/joaovitormiranda-eng/jv-engineering-website):** Código-fonte do portfólio pessoal em Hugo hospedado no GitHub Pages.
-- ⚙️ **[SEL0337-Pratica1](https://github.com/joaovitormiranda-eng/SEL0337-Pratica1):** Scripts de automação em Bash, manipulação de arquivos Linux e gerenciamento de permissões.
+- ⚙️ **[SEL0337-Pratica1](https://github.com/joaovitormiranda-eng/SEL0337):** Scripts de automação em Bash, manipulação de arquivos Linux e gerenciamento de permissões.
