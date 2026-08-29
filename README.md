@@ -43,7 +43,9 @@
 
 ---
 
-### 📂 Repositórios em Destaque
+### 📁 Repositórios em Destaque
 
-- 🌐 **[jv-engineering-website](https://github.com/joaovitormiranda-eng/jv-engineering-website):** Código-fonte do portfólio pessoal em Hugo hospedado no GitHub Pages.
-- ⚙️ **[SEL0337-Pratica1](https://github.com/joaovitormiranda-eng/SEL0337):** Scripts de automação em Bash, manipulação de arquivos Linux e gerenciamento de permissões.
+* ⚡ **[analise-qee-python](https://github.com/joaovitormiranda-eng/analise-qee-python)**: Pipeline automatizado em Python para ETL, diagnóstico normativo de Qualidade de Energia (PRODIST/ANEEL) e emissão de laudos em LaTeX.
+* 🌐 **[jv-engineering-website](https://github.com/joaovitormiranda-eng/jv-engineering-website)**: Código-fonte do portfólio profissional de engenharia e ciência de dados, construído em Hugo e implantado via GitHub Pages.
+* ⚙️ **[SEL0337](https://github.com/joaovitormiranda-eng/SEL0337)**: Scripts de automação em Bash, gerenciamento de processos/arquivos em Linux e práticas de Sistemas Operacionais.
+* 📊 **[MATLAB](https://github.com/joaovitormiranda-eng/MATLAB)**: Rotinas computacionais, algoritmos de simulação e análises numéricas aplicadas à Engenharia Elétrica.
