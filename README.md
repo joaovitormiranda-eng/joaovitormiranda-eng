@@ -25,7 +25,8 @@ Sou movido pelo desafio de transformar problemas complexos e desestruturados em 
 | Área | Tecnologias & Ferramentas |
 | :--- | :--- |
 | **Business Intelligence & Dados** | Power BI, Power Query, DAX, SQL, Modelagem Relacional, APIs REST (Zendesk) |
-| **Linguagens & Scripting** | Python (Pandas, ETL, Automação), C/C++, GNU Bash, MATLAB, JSON, Git/GitHub |
+| **Linguagens & Scripting** | Python (Pandas, ETL, Automação), C/C++, JavaScript, GNU Bash, MATLAB, JSON |
+| **Desenvolvimento Web & Deploy** | HTML5, CSS3, Hugo (SSG), Git/GitHub Actions, GitHub Pages |
 | **Consultoria & Projetos** | Estruturação de Problemas, Análise Quantitativa, Apresentações Executivas |
 | **Engenharia & Sistemas** | Integração de Sistemas, Monitoramento Térmico, Cabeamento (HV), AutoCAD |
 
